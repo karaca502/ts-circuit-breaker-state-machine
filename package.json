@@ -1,0 +1,17 @@
+{
+  "name": "ts-circuit-breaker-state-machine",
+  "version": "0.1.0",
+  "description": "A dependency-free circuit breaker that tracks consecutive failures and gates calls through closed, open, and half-open states.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {}
+}
